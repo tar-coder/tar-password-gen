@@ -4,7 +4,7 @@ Python ဖြင့် ရေးသားထားသော လုံခြု�
 
 ### အသုံးပြုနည်း (Termux)
 ```bash
-git clone https://github.com/tar-password-gen
+git clone https://github.com/tar-coder/tar-password-gen
 cd tar-password-gen
 python main.py
 ```
