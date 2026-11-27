@@ -1,5 +1,5 @@
-# import random
-import string
+import random
+import random
 
 print("=== TAR-CODER PASSWORD GENERATOR ===")
 
